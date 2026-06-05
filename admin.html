@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Điện thoại Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main style="padding:24px;max-width:900px;margin:0 auto">
+    <h2>Admin - Quản lý sản phẩm</h2>
+    <div id="login-row">
+      <input id="admin-pass" placeholder="Mật khẩu admin" />
+      <button id="login-btn" class="primary">Đăng nhập</button>
+    </div>
+
+    <div id="admin-area" style="display:none;margin-top:16px">
+      <form id="product-form">
+        <label>Id<input name="id" required /></label>
+        <label>Tiêu đề<input name="title" required /></label>
+        <label>Mô tả<input name="desc" required /></label>
+        <label>Giá<input name="price" type="number" required /></label>
+        <label>Ảnh<input id="image-file" type="file" accept="image/*" /></label>
+        <input type="hidden" name="img" />
+        <button type="submit" class="primary">Lưu sản phẩm</button>
+      </form>
+
+      <h3>Danh sách sản phẩm</h3>
+      <div id="admin-products"></div>
+
+      <h3>Đơn hàng</h3>
+      <div id="orders"></div>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

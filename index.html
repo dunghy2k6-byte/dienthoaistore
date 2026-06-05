@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>iPhone Minh Dũng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-left">
+      <span>123 Lê Văn Việt, Quận 9, Tp.HCM</span>
+      <span>info@example.com</span>
+    </div>
+    <div class="topbar-right">
+      <span>Theo dõi: </span>
+      <a href="#">FB</a>
+      <a href="#">TW</a>
+      <a href="#">IN</a>
+      <a href="#">IG</a>
+    </div>
+  </div>
+  <header class="site-header">
+    <h1>iPhone Minh Dũng</h1>
+    <div class="header-actions">
+      <input id="search" placeholder="Tìm điện thoại..." />
+      <button id="cart-btn">Giỏ hàng (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <section class="hero-banner">
+    <div class="hero-content">
+      <div class="hero-copy">
+        <div class="hero-tag">NEW ARRIVAL</div>
+        <h2>Mẫu mới nhất 2026</h2>
+        <p>Chọn ngay điện thoại Apple cao cấp với thiết kế sang trọng, hiệu năng mạnh mẽ và camera chuyên nghiệp.</p>
+        <button id="hero-button" class="primary hero-button">XEM NGAY</button>
+      </div>
+      <div class="hero-image">
+        <img id="hero-promo-img" src="" alt="Promo product" />
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="products-section">
+      <h2>Sản phẩm nổi bật</h2>
+      <div id="products" class="products-grid"></div>
+    </section>
+
+    <section class="promo-offers">
+      <div class="promo-head">
+        <span class="promo-label">Siêu ưu đãi</span>
+        <h3>Khuyến mãi mua iPhone tặng sạc, ốp lưng</h3>
+        <p>Nhận ngay ốp lưng và sạc nhanh chính hãng cho mọi đơn hàng iPhone. Nhập mã VIPPHONE để giảm thêm 500.000đ khi thanh toán.</p>
+      </div>
+      <div class="promo-grid">
+        <article class="promo-card">
+          <div class="promo-badge">1</div>
+          <h4>Tặng ốp lưng</h4>
+          <p>Mua bất kỳ iPhone nào cũng được tặng ốp lưng chính hãng.</p>
+        </article>
+        <article class="promo-card">
+          <div class="promo-badge">2</div>
+          <h4>Tặng sạc nhanh</h4>
+          <p>Tất cả sản phẩm đều kèm sạc nhanh chính hãng.</p>
+        </article>
+        <article class="promo-card">
+          <div class="promo-badge">3</div>
+          <h4>Tặng tai nghe</h4>
+          <p>Với iPhone 17 Pro Max, nhận thêm tai nghe không dây cao cấp.</p>
+        </article>
+        <article class="promo-card">
+          <div class="promo-badge">4</div>
+          <h4>Giảm giá VIP</h4>
+          <p>Nhập mã VIPPHONE để giảm ngay 500.000đ khi thanh toán.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-card footer-brand">
+      <h3>iPhone Minh Dũng</h3>
+      <p>Chúng tôi mang đến điện thoại iPhone xịn, bảo hành an tâm và giao hàng nhanh trong TP.HCM.</p>
+      <div class="footer-socials">
+        <a href="#">Fb</a>
+        <a href="#">Tw</a>
+        <a href="#">In</a>
+      </div>
+    </div>
+    <div class="footer-card footer-info">
+      <h4>Địa chỉ</h4>
+      <p>123 Lê Văn Việt</p>
+      <p>Quận 9, TP.HCM</p>
+      <p>Điện thoại: 0977725536</p>
+      <p>Email: info@example.com</p>
+    </div>
+    <div class="footer-card footer-links">
+      <h4>Liên kết nhanh</h4>
+      <ul>
+        <li><a href="#">Trang chủ</a></li>
+        <li><a href="#">Sản phẩm</a></li>
+        <li><a href="#">Giới thiệu</a></li>
+      </ul>
+    </div>
+    <div class="footer-card footer-newsletter">
+      <h4>Đăng ký nhận tin</h4>
+      <p>Nhận thông báo khuyến mãi và sản phẩm mới nhất qua email.</p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Nhập email của bạn" />
+        <button type="button" class="secondary">Đăng ký</button>
+      </form>
+    </div>
+  </footer>
+
+  <aside id="cart" class="cart" aria-hidden="true">
+    <h3>Giỏ hàng</h3>
+    <div id="cart-items" class="cart-items"></div>
+    <div id="cart-promo" class="cart-promo"></div>
+    <div class="cart-footer">
+      <div>Thành tiền: <strong id="cart-total">0₫</strong></div>
+      <button id="checkout-btn" class="primary">Thanh toán</button>
+    </div>
+    <button id="close-cart" class="close">×</button>
+  </aside>
+
+  <div id="product-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close">×</button>
+      <div class="modal-body">
+        <img id="modal-image" src="" alt="" />
+        <div class="modal-info">
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <div class="price" id="modal-price"></div>
+          <div class="field-row">
+            <label><span>Số lượng</span><input id="modal-qty" type="number" min="1" value="1" /></label>
+          </div>
+          <div class="field-row">
+            <span>Màu sắc</span>
+            <div id="modal-color-picker" class="color-picker"></div>
+            <input type="hidden" id="modal-color" value="Black" />
+          </div>
+          <button id="modal-add" class="primary">Thêm vào giỏ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="checkout-modal" class="modal" aria-hidden="true">
+    <div class="modal-content medium">
+      <button class="modal-close">×</button>
+      <h3>Thanh toán</h3>
+      <div class="checkout-layout">
+        <form id="checkout-form" class="checkout-form">
+          <div class="field-row">
+            <label><span>Họ và tên</span><input name="name" required /></label>
+          </div>
+          <div class="field-row">
+            <label><span>Địa chỉ</span><input name="address" required /></label>
+          </div>
+          <div class="field-row">
+            <label><span>Số điện thoại</span><input name="phone" required /></label>
+          </div>
+          <div class="field-row coupon-row">
+            <label><span>Mã giảm giá</span><input id="checkout-coupon" name="coupon" placeholder="VIPPHONE" /></label>
+            <button type="button" id="apply-coupon" class="secondary">Áp dụng</button>
+          </div>
+          <button type="submit" class="primary">Xác nhận</button>
+        </form>
+        <div class="checkout-sidebar">
+          <div class="checkout-summary"></div>
+          <div class="qr-payment">
+            <p>Quét QR để thanh toán nhanh</p>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=ThanhToan" alt="QR code thanh toán" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
